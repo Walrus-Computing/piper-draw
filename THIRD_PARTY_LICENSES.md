@@ -78,7 +78,7 @@ This file lists the licenses of all production dependencies used by Piper Draw.
 | buffer | 6.0.3 | MIT |
 | camera-controls | 3.1.2 | MIT |
 | cross-env | 7.0.3 | MIT |
-| cross-spawn | 7.0.6 | MIT |
+| cross-spawn | 7.1.2 | MIT |
 | detect-gpu | 5.0.70 | MIT |
 | draco3d | 1.5.7 | Apache-2.0 |
 | fflate | 0.8.2 | MIT |
