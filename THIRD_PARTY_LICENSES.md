@@ -11,8 +11,8 @@ This file lists the licenses of all production dependencies used by Piper Draw.
 | PyMatching | 2.3.1 | Apache-2.0 |
 | PyYAML | 6.0.3 | MIT |
 | annotated-types | 0.7.0 | MIT |
-| anyio | 4.13.0 | MIT |
-| certifi | 2026.2.25 | MPL-2.0 |
+| anyio | 4.14.2 | MIT |
+| certifi | 2026.11.20 | MPL-2.0 |
 | charset-normalizer | 3.4.7 | MIT |
 | click | 8.3.2 | BSD-3-Clause |
 | contourpy | 1.3.3 | BSD |
@@ -22,7 +22,7 @@ This file lists the licenses of all production dependencies used by Piper Draw.
 | galois | 0.4.10 | MIT |
 | h11 | 0.16.0 | MIT |
 | httptools | 0.7.1 | MIT |
-| idna | 3.11 | BSD-3-Clause |
+| idna | 3.22 | BSD-3-Clause |
 | kiwisolver | 1.5.0 | BSD |
 | lark | 1.3.1 | MIT |
 | llvmlite | 0.47.0 | BSD-2-Clause AND Apache-2.0 WITH LLVM-exception |
@@ -31,7 +31,7 @@ This file lists the licenses of all production dependencies used by Piper Draw.
 | numba | 0.65.0 | BSD |
 | numpy | 2.2.6 | BSD |
 | packaging | 26.0 | Apache-2.0 OR BSD-2-Clause |
-| pillow | 12.2.0 | MIT-CMU |
+| pillow | 13.0.0 | MIT-CMU |
 | pycollada | 0.9.3 | BSD |
 | pycryptosat | 5.11.21 | MIT |
 | pydantic | 2.13.0 | MIT |
@@ -43,17 +43,17 @@ This file lists the licenses of all production dependencies used by Piper Draw.
 | pyzx | 0.10.0 | Apache-2.0 |
 | requests | 2.33.1 | Apache-2.0 |
 | scipy | 1.17.1 | BSD |
-| semver | 3.0.4 | BSD |
+| semver | 3.2.2 | BSD |
 | sinter | 1.15.0 | Apache-2.0 |
 | six | 1.17.0 | MIT |
 | sniffio | — | MIT |
-| starlette | 1.0.0 | BSD-3-Clause |
+| starlette | 1.11.2 | BSD-3-Clause |
 | stim | 1.15.0 | Apache-2.0 |
 | tqec | 0.2.0 | Apache-2.0 |
 | tqecd | 0.1.3 | Apache-2.0 |
 | typing-inspection | 0.4.2 | MIT |
 | typing_extensions | 4.15.0 | PSF-2.0 |
-| urllib3 | 2.6.3 | MIT |
+| urllib3 | 2.8.1 | MIT |
 | uvicorn | 0.44.0 | BSD-3-Clause |
 | uvloop | 0.22.1 | Apache-2.0; MIT |
 | watchfiles | 1.1.1 | MIT |
